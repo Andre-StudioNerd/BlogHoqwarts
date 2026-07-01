@@ -1,0 +1,23 @@
+.footer {
+  text-align: center;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #222222; /* Cinza opaco ideal para o fundo escuro */
+  opacity: 1; /* Garante que o Firefox aplique a cor correta */
+  font-style: italic; /* Opcional: dá um charme extra ao placeholder */
+}
+
+/* Firefox */
+input::-moz-placeholder,
+textarea::-moz-placeholder {
+  color: #222222;
+  opacity: 1;
+}
+
+/* Internet Explorer antigos (apenas por garantia) */
+input:-ms-input-placeholder,
+textarea:-ms-input-placeholder {
+  color: #222222;
+}
